@@ -4,18 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "9cb28db3146f42cd",
+        "id": "c54da778c32522f6",
         "type": "tabs",
         "children": [
           {
-            "id": "bbb320a2b8800d79",
+            "id": "4e68093828bacf1f",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "A-Level/Further Mathematics/Core Pure/Linear Transformations/Worksheets/Customised Problem Sheet - Linear Transformations.pdf"
+                "file": "A-Level/Further Mathematics/Core Pure/Linear Transformations/Worksheets/Customised Problem Sheet - Linear Transformations.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
+              "icon": "lucide-file",
               "title": "Customised Problem Sheet - Linear Transformations"
             }
           }
@@ -180,21 +182,27 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "bbb320a2b8800d79",
+  "active": "4e68093828bacf1f",
   "lastOpenFiles": [
+    "A-Level/Further Mathematics/Core Pure/Linear Transformations/corrected questions/Q. Determine Equations of Invariant lines of M.md",
+    "A-Level/Further Mathematics/Core Pure/Linear Transformations/corrected questions/Q. That one Question 8 from the fm test.md",
+    "A-Level/Further Mathematics/Core Pure/Linear Transformations/corrected questions/Q. That one Question 7 from the first ever FM test.md",
+    "A-Level/Further Mathematics/Core Pure/Linear Transformations/corrected questions/Q. Invariant point around the origin to find k.md",
+    "A-Level/Further Mathematics/Core Pure/Linear Transformations/corrected questions/Q. Show that the invariant points form an a line of invariant points.md",
+    "A-Level/Further Mathematics/Core Pure/Linear Transformations/corrected questions/Q. Given distance A'B' is sqrt(58), determine values of a.md",
+    "A-Level/Further Mathematics/Core Pure/Linear Transformations/corrected questions/Q. Find k when M represents an enlargement.md",
+    "A-Level/Further Mathematics/Core Pure/Matrices/corrected questions/Q. A colony of small mammals is being studied.md",
+    "A-Level/Further Mathematics/Core Pure/Matrices/corrected questions/Q. 10M_-1 + M = I, Find k.md",
+    "A-Level/Further Mathematics/Core Pure/Matrices/corrected questions/Q. Given a matrix square, find a and b.md",
+    "A-Level/Further Mathematics/Core Pure/Linear Transformations/Worksheets/Customised Problem Sheet - Linear Transformations.pdf",
     "A-Level/Further Mathematics/Core Pure/Linear Transformations/Worksheets/Customised Problem Sheet - Linear Transformations.md",
     "A-Level/Further Mathematics/Core Pure/Complex Numbers/Roots Of Unity.md",
     "A-Level/Further Mathematics/Core Pure/Complex Numbers/Nth roots Of Complex Numbers.md",
     "A-Level/Further Mathematics/Core Pure/Complex Numbers/Roots of polynomials.md",
     "A-Level/Further Mathematics/Core Pure/Polar Coordinates/Polar Coordinates and equations.md",
-    "A-Level/Further Mathematics/Core Pure/Linear Transformations/Worksheets/Customised Problem Sheet - Linear Transformations.pdf",
     "A-Level/Further Mathematics/Core Pure/Linear Transformations/Linear Transformations in Two Dimensions.md",
     "A-Level/Further Mathematics/Core Pure/Linear Transformations/Linear Transformations in Three Dimensions.md",
     "A-Level/Further Mathematics/Core Pure/Linear Transformations/Invariant points and Invariant lines.md",
-    "A-Level/Further Mathematics/Core Pure/Linear Transformations/corrected questions/Q. That one Question 8 from the fm test.md",
-    "A-Level/Further Mathematics/Core Pure/Linear Transformations/corrected questions/Q. That one Question 7 from the first ever FM test.md",
-    "A-Level/Further Mathematics/Core Pure/Linear Transformations/corrected questions/Q. Determine Equations of Invariant lines of M.md",
-    "A-Level/Further Mathematics/Core Pure/Linear Transformations/corrected questions/Q. Given distance A'B' is sqrt(58), determine values of a.md",
     "A-Level/Further Mathematics/Core Pure/Roots Of Polynomials/corrected questions/Q. The cubic equation ax cubed + bx squared - 19x - b = 0.md",
     "A-Level/Further Mathematics/Core Pure/Roots Of Polynomials/Expressions relating to the roots of a polynomial.md",
     "A-Level/Further Mathematics/Core Pure/Roots Of Polynomials/Roots of a quartic equation.md",
@@ -203,13 +211,7 @@
     "A-Level/Further Mathematics/Core Pure/Proof By Induction/Divisbility Proof By Induction.md",
     "A-Level/Further Mathematics/Core Pure/Proof By Induction/Proof By Induction.md",
     "A-Level/Further Mathematics/Core Pure/Proof By Induction/Matrix Proof by Induction.md",
-    "A-Level/Further Mathematics/Core Pure/Proof By Induction/Series Proof By Induction.md",
-    "A-Level/Further Mathematics/Core Pure/Methods In Calculus/Improper Integrals.md",
     "Personal 1",
-    "A-Level/Further Mathematics/Core Pure/Polar Coordinates/Area enclosed by a polar curves.md",
-    "A-Level/Further Mathematics/Core Pure/Polar Coordinates/Tangents to polar curves.md",
-    "A-Level/Further Mathematics/Core Pure/Polar Coordinates/Sketching Curves.md",
-    "A-Level/Further Mathematics/Core Pure/Differential Equations/Second Order Non-Homogeneous differential equations.md",
     "Personal",
     "Archive",
     "A-Level/Further Mathematics/Further Mechanics 2/Simple Harmonic Motion/corrected questions",
